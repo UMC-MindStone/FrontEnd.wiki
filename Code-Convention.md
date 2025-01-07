@@ -4,7 +4,7 @@
 * 세미콜론 가능하면 생략하기
 * 후행 쉼표 활용하기
 
-### funtion name
+### function name
 * 초기화 -> init~~
 * 갱신 -> update~~
 * 삭제 -> remove~~
