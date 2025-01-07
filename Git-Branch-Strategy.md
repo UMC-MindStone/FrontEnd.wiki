@@ -4,15 +4,15 @@
 # Git Flow
 1. `develop` 브랜치를 기준으로 한 `feature` 브랜치를 따서 작업을 진행한다. 
 
-    * 맡은 기능별로 branch 이름을 정함 (feature/tutorial)
+    * 맡은 기능별로 branch 이름을 정한다. (feature/tutorial)
 
 2. 작업이 완료된 `feature` 브랜치는 `develop` 브랜치로 병합한다.
 
-    * Pull Request 를 통해 작업 내용을 Review 받은 후 해당 PR 을 Merge 하는 방식으로 진행
+    * Pull Request 를 통해 작업 내용을 Review 받은 후 해당 PR 을 Merge 하는 방식으로 진행한다.
 
-3. 다음 출시 버전을 위해 개발 중인 `develop` 브랜치에서 `release` 브랜치를 따서 배포를 위한 준비
+3. 다음 출시 버전을 위해 개발 중인 `develop` 브랜치에서 `release` 브랜치를 따서 배포를 위한 준비한다.
   
-    * 이때 발견되는 버그들은 `release` 브랜치에서 바로 반영
+    * 이때 발견되는 버그들은 `release` 브랜치에서 바로 반영한다.
 
 4. 충분한 테스트 후에, 일정한 주기로 (일반적으로는 배포하고자 하는 버전 단위) `main` 브랜치로 Merge 하여 제품을 출시한다.
 
