@@ -1,14 +1,18 @@
 # Coding Detail Convention
 
 * 중복 구문 피하기
-
 * 세미콜론 가능하면 생략하기
 * 후행 쉼표 활용하기
+
+### funtion name
 * 초기화 > init~~
 * 갱신 > update~~
 * 삭제 - remove~~
 * 통신 get, delete, put, post 이름에 따라 하기
 * 수명 getUserList(), postuser), putProfile
+
+### 기타
+
 * 화면 비율 pX로 확인 후 dp로 변환하여 사용하기
 * 캘린더는 material calendarview 사용하기
 
