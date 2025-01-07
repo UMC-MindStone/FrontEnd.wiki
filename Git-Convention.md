@@ -10,19 +10,15 @@
 * **[Docs]** : 문서 수정 (코드 변경 없이 문서만 수정할 때)
 
 
-## Branch Convention
-* 맡은 기능별로 branch 이름을 정함 (feature/tutorial)
-* main: 안정적인 배포 브런치
-* develop: 개발 진행 브랜치
-* feat/기능명: 새로운 기능 개발 브랜치 (예: feat/login)
-
 ## Issue Convention
 * **[유형] issue에 올릴 내용** (예: `[Feat] 로그인 기능 구현`)
+
 
 ## PR Convention 
 * **[유형] PR에 올릴 내용** (ex: `[Feat] 로그인 기능 구현`)
 * 개발한 내용 상세 설명하기
 * 전체 동의 시 merge
+
 
 ## Commit Convention
 * 맨 앞에 해당하는 이슈번호 붙이기
