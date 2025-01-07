@@ -15,9 +15,8 @@
 * 화면 비율 px로 확인 후 dp로 변환하여 사용하기
 * 캘린더는 material calendarview 사용하기
 
-# Naming Convention
 
-## ☑️ Kotlin Naming rules
+# Kotlin Naming rules
 
 * **`클래스/파일명` : PascalCase**
 
@@ -36,7 +35,7 @@
     (ex: MAX_RETRY_COUNT)
 
 
-## ☑️ XML Naming rules
+# Android-Style-Guide
 
 ### 1. Layout
 
