@@ -5,11 +5,10 @@
 * 후행 쉼표 활용하기
 
 ### funtion name
-* 초기화 > init~~
-* 갱신 > update~~
-* 삭제 - remove~~
-* 통신 get, delete, put, post 이름에 따라 하기
-* 수명 getUserList(), postuser), putProfile
+* 초기화 -> init~~
+* 갱신 -> update~~
+* 삭제 -> remove~~
+* 통신 -> get, delete, put, post 이름에 따라서 함수명 -> getUserList(), postuser(), putProfile , ...
 
 ### 기타
 
