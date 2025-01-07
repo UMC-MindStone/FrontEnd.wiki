@@ -12,7 +12,7 @@
 
 ### 기타
 
-* 화면 비율 pX로 확인 후 dp로 변환하여 사용하기
+* 화면 비율 px로 확인 후 dp로 변환하여 사용하기
 * 캘린더는 material calendarview 사용하기
 
 # Naming Convention
