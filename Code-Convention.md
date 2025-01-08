@@ -80,3 +80,24 @@
 
 ### 3. Drawable
 
+* `<WHAT>(_<WHERE>)_<DESCRIPTION>(_<SIZE>)`
+* 이미지가 여러군데에서 활용될 경우, `<WHERE>`는 생략 가능
+* 이미지의 크기가 1개밖에 없는 경우, `<SIZE>`는 생략 가능
+
+**What
+| Prefix | 설명 |
+| ------------- | ------------- |
+| `btn_` | 버튼으로 쓰이는 이미지 |
+| `ic_` | 버튼이 아닌 화면에 보여지는 이미지 |
+| `bg_` | 버튼이 아닌 화면에 보여지는 이미지 |
+| `img_` | 실제사진이거나 아이콘형태가 아닌 일러스트형태의 이미지 |
+| `div_` | divider로 활용되는 이미지 |
+
+**Selector
+| 상태 | Suffix |
+| ------------- | ------------- |
+| Normal | `_normal` |
+| Pressed | `_pressed` |
+| Focused | `_focused` |
+| Disabled | `_disabled` |
+| Selected | `_selected` |
