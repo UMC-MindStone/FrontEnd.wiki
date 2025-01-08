@@ -49,6 +49,8 @@
 |`activity_`|Activity에서 쓰이는 layout|
 |`fragment_`|Fragment에서 쓰이는 layout|
 |`dialog_`|Dialog에서 쓰이는 layout|
+|`view_`|CustomView에서 쓰이는 layout|
+|`item_`|RecyclerView, GridView, ListView등에서 ViewHolder에 쓰이는 layout|
 
 ### 2. ID
 
@@ -77,3 +79,4 @@
 |`View(밑줄, 경계선, 라인)`|view|
 
 ### 3. Drawable
+
