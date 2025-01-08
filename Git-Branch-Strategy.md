@@ -39,7 +39,7 @@
 
 기능 개발이 완료되면 `develop` 브랜치로 병합한다.
 
-이름 형식: feature/기능이름 (예: `feature/login`, `feature/dashboard`)
+이름 형식: feat/기능이름 (예: `feat/login`, `feat/dashboard`)
 
 
 ## `release`
