@@ -12,9 +12,9 @@
     - Material Design → 기본 UI 구성 및 디자인 시스템
 
 - ### 네트워크 및 API 연동
-    - Retrofit
-    - OkHttp
-    - Gson
+    - Retrofit → API 연동
+    - OkHttp → HTTP 요청 및 네트워크 통신
+    - Gson → JSON 데이터 파싱
 
 - ### 상태 관리 및 데이터 저장
     - ViewModel → 상태 관리
