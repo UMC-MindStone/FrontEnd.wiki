@@ -57,6 +57,7 @@
 ### 2. ID
 
 * **View ID :** `[파일 이름]_[설명]_[뷰 약자]` 중간 설명은 camelCase로 작성
+* 이미지가 여러군데에서 활용될 경우, `[파일 이름]`은 생략 가능
 
     (ex. MainActivity의 요소라면, main_albumlmg_iv)
 
